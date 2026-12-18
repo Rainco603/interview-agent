@@ -1,0 +1,136 @@
+{
+  "seed": 42,
+  "question_total": 192,
+  "question_split": {
+    "train": 144,
+    "val": 24,
+    "test": 24
+  },
+  "category_distribution": {
+    "algorithm": 24,
+    "database": 24,
+    "frontend": 24,
+    "java": 24,
+    "ml": 24,
+    "network": 24,
+    "os": 24,
+    "se": 24
+  },
+  "difficulty_distribution": {
+    "1": 64,
+    "2": 64,
+    "3": 64
+  },
+  "synthetic_total": 3080,
+  "synthetic_split": {
+    "train": 2464,
+    "val": 336,
+    "test": 280
+  },
+  "classifier_rows": {
+    "train": 3328,
+    "val": 432,
+    "test": 376,
+    "test_curated": 24,
+    "test_curated_aug": 96
+  },
+  "scorer_rows": {
+    "train": 1440,
+    "val": 240,
+    "test": 240
+  },
+  "scorer_score_distribution": {
+    "3.0": 288,
+    "2.0": 288,
+    "5.0": 288,
+    "1.0": 288,
+    "4.0": 288
+  },
+  "categories": [
+    {
+      "id": "java",
+      "name": "Java后端开发"
+    },
+    {
+      "id": "frontend",
+      "name": "前端开发"
+    },
+    {
+      "id": "algorithm",
+      "name": "算法与数据结构"
+    },
+    {
+      "id": "os",
+      "name": "操作系统"
+    },
+    {
+      "id": "network",
+      "name": "计算机网络"
+    },
+    {
+      "id": "database",
+      "name": "数据库"
+    },
+    {
+      "id": "ml",
+      "name": "机器学习与AI"
+    },
+    {
+      "id": "se",
+      "name": "软件工程与综合"
+    }
+  ],
+  "difficulties": [
+    {
+      "id": 1,
+      "name": "基础"
+    },
+    {
+      "id": 2,
+      "name": "进阶"
+    },
+    {
+      "id": 3,
+      "name": "困难"
+    }
+  ],
+  "question_types": [
+    {
+      "id": "concept",
+      "name": "概念定义题"
+    },
+    {
+      "id": "principle",
+      "name": "原理机制题"
+    },
+    {
+      "id": "compare",
+      "name": "对比区别题"
+    },
+    {
+      "id": "process",
+      "name": "流程步骤题"
+    },
+    {
+      "id": "design",
+      "name": "设计方案题"
+    },
+    {
+      "id": "troubleshoot",
+      "name": "排查优化题"
+    },
+    {
+      "id": "coding",
+      "name": "手写代码题"
+    }
+  ],
+  "qtype_distribution_curated": {
+    "compare": 52,
+    "concept": 85,
+    "principle": 18,
+    "coding": 3,
+    "process": 15,
+    "troubleshoot": 8,
+    "design": 11
+  }
+}

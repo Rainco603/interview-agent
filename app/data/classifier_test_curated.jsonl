@@ -1,0 +1,24 @@
+{"qid": "algorithm-005", "text": "冒泡排序、选择排序、插入排序的思想和复杂度？", "category": "algorithm", "difficulty": 1, "qtype": "concept"}
+{"qid": "algorithm-014", "text": "BFS 和 DFS 的区别及适用场景？", "category": "algorithm", "difficulty": 2, "qtype": "compare"}
+{"qid": "algorithm-020", "text": "单调栈和单调队列分别解决什么问题？", "category": "algorithm", "difficulty": 3, "qtype": "concept"}
+{"qid": "database-001", "text": "关系型数据库和非关系型数据库有什么区别？", "category": "database", "difficulty": 1, "qtype": "compare"}
+{"qid": "database-009", "text": "为什么 MySQL InnoDB 索引使用 B+ 树而不是 B 树或哈希？", "category": "database", "difficulty": 2, "qtype": "principle"}
+{"qid": "database-018", "text": "缓存穿透、击穿、雪崩分别是什么？如何解决？", "category": "database", "difficulty": 3, "qtype": "concept"}
+{"qid": "frontend-003", "text": "实现元素水平垂直居中的常用方法有哪些？", "category": "frontend", "difficulty": 1, "qtype": "concept"}
+{"qid": "frontend-011", "text": "谈谈作用域、作用域链和变量提升。", "category": "frontend", "difficulty": 2, "qtype": "concept"}
+{"qid": "frontend-018", "text": "Vue 的 diff 算法是怎样的？key 的作用是什么？", "category": "frontend", "difficulty": 3, "qtype": "process"}
+{"qid": "java-003", "text": "== 和 equals() 有什么区别？", "category": "java", "difficulty": 1, "qtype": "compare"}
+{"qid": "java-014", "text": "常见的垃圾回收算法和垃圾回收器有哪些？", "category": "java", "difficulty": 2, "qtype": "concept"}
+{"qid": "java-024", "text": "什么是接口幂等性？如何保证接口幂等？", "category": "java", "difficulty": 3, "qtype": "design"}
+{"qid": "ml-003", "text": "请解释偏差和方差，以及偏差-方差权衡。", "category": "ml", "difficulty": 1, "qtype": "compare"}
+{"qid": "ml-014", "text": "朴素贝叶斯的原理是什么？为什么叫“朴素”？", "category": "ml", "difficulty": 2, "qtype": "principle"}
+{"qid": "ml-022", "text": "什么是交叉验证？如何进行超参数调优？", "category": "ml", "difficulty": 3, "qtype": "troubleshoot"}
+{"qid": "network-003", "text": "请描述 TCP 三次握手和四次挥手的过程。", "category": "network", "difficulty": 1, "qtype": "process"}
+{"qid": "network-015", "text": "在浏览器输入 URL 到页面展示，中间经历了哪些过程？", "category": "network", "difficulty": 2, "qtype": "process"}
+{"qid": "network-019", "text": "对称加密和非对称加密有什么区别？数字签名如何工作？", "category": "network", "difficulty": 3, "qtype": "compare"}
+{"qid": "os-003", "text": "常见的进程调度算法有哪些？", "category": "os", "difficulty": 1, "qtype": "concept"}
+{"qid": "os-011", "text": "分页存储管理中，逻辑地址如何转换为物理地址？", "category": "os", "difficulty": 2, "qtype": "concept"}
+{"qid": "os-017", "text": "多级反馈队列调度算法的思想是什么？", "category": "os", "difficulty": 3, "qtype": "concept"}
+{"qid": "se-005", "text": "软件测试分为哪些类型？黑盒和白盒测试有什么区别？", "category": "se", "difficulty": 1, "qtype": "compare"}
+{"qid": "se-010", "text": "什么是持续集成和持续部署（CI/CD）？", "category": "se", "difficulty": 2, "qtype": "concept"}
+{"qid": "se-019", "text": "如何设计一个高可用、高并发的系统？", "category": "se", "difficulty": 3, "qtype": "design"}

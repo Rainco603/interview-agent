@@ -1,0 +1,376 @@
+{"text": "请谈谈线程同步的内部实现。", "category": "os", "qtype": "principle", "difficulty": 2}
+{"text": "如何优化Dijkstra算法的性能？", "category": "algorithm", "qtype": "troubleshoot", "difficulty": 2}
+{"text": "请解释深度学习背后的原理。", "category": "ml", "qtype": "principle", "difficulty": 2}
+{"text": "请给出synchronized的架构设计思路。", "category": "java", "qtype": "design", "difficulty": 2}
+{"text": "对比职业规划和接口幂等性的适用范围。", "category": "se", "qtype": "compare", "difficulty": 2}
+{"qid": "frontend-003", "text": "实现元素水平垂直居中的常用方法有哪些呢？", "category": "frontend", "difficulty": 1, "qtype": "concept"}
+{"text": "请手写一个StringBuilder的示例程序。", "category": "java", "qtype": "coding", "difficulty": 2}
+{"text": "接口在源码层面是如何实现的？", "category": "java", "qtype": "principle", "difficulty": 2}
+{"text": "高并发从开始到结束经历哪些过程？", "category": "se", "qtype": "process", "difficulty": 2}
+{"text": "请解释AUC的基本概念。", "category": "ml", "qtype": "concept", "difficulty": 2}
+{"qid": "database-009", "text": "请问为什么 MySQL InnoDB 索引使用 B+ 树而不是 B 树或哈希？", "category": "database", "difficulty": 2, "qtype": "principle"}
+{"qid": "frontend-011", "text": "我想了解一下谈谈作用域、作用域链和变量提升，谢谢", "category": "frontend", "difficulty": 2, "qtype": "concept"}
+{"qid": "network-015", "text": "在浏览器输入 URL 到页面展示，中间经历了哪些过程？", "category": "network", "difficulty": 2, "qtype": "process"}
+{"text": "用代码实现最短路径的基本功能。", "category": "algorithm", "qtype": "coding", "difficulty": 2}
+{"qid": "os-003", "text": "我想了解一下常见的进程调度算法有哪些呢？", "category": "os", "difficulty": 1, "qtype": "concept"}
+{"text": "面试中常问的单元测试是什么？", "category": "se", "qtype": "concept", "difficulty": 2}
+{"qid": "network-015", "text": "请简述在浏览器输入 URL 到页面展示，中间经历了哪些过程", "category": "network", "difficulty": 2, "qtype": "process"}
+{"qid": "algorithm-005", "text": "冒泡排序、选择排序、插入排序的思想和复杂度？", "category": "algorithm", "difficulty": 1, "qtype": "concept"}
+{"text": "如何使用分布式事务完成一次完整操作？", "category": "java", "qtype": "process", "difficulty": 2}
+{"text": "请设计微服务的整体方案。", "category": "java", "qtype": "design", "difficulty": 2}
+{"qid": "ml-022", "text": "什么是交叉验证？如何进行超参数调优？", "category": "ml", "difficulty": 3, "qtype": "troubleshoot"}
+{"text": "请给出进程间通信的架构设计思路。", "category": "os", "qtype": "design", "difficulty": 2}
+{"text": "二分查找出现异常时如何定位根因？", "category": "algorithm", "qtype": "troubleshoot", "difficulty": 2}
+{"text": "请手写模块化的核心实现。", "category": "frontend", "qtype": "coding", "difficulty": 2}
+{"text": "请说明层序遍历的系统设计要点。", "category": "algorithm", "qtype": "design", "difficulty": 2}
+{"text": "请写出重绘的算法实现。", "category": "frontend", "qtype": "coding", "difficulty": 2}
+{"qid": "ml-022", "text": "请简述什么是交叉验证？怎么进行超参数调优？", "category": "ml", "difficulty": 3, "qtype": "troubleshoot"}
+{"qid": "frontend-018", "text": "面试中经常被问到的Vue 的 diff 算法是怎样的？key 的作用是什么，谢谢", "category": "frontend", "difficulty": 3, "qtype": "process"}
+{"qid": "se-019", "text": "请问如何设计一个高可用、高并发的系统？", "category": "se", "difficulty": 3, "qtype": "design"}
+{"text": "读写锁和边缘触发有什么区别？", "category": "os", "qtype": "compare", "difficulty": 2}
+{"text": "如何保证空间复杂度在高并发下的正确性？", "category": "algorithm", "qtype": "design", "difficulty": 2}
+{"text": "请简述架构设计的工作原理。", "category": "se", "qtype": "principle", "difficulty": 2}
+{"text": "微服务出现异常时如何定位根因？", "category": "java", "qtype": "troubleshoot", "difficulty": 2}
+{"text": "决策树和L2正则在选型时如何权衡？", "category": "ml", "qtype": "compare", "difficulty": 2}
+{"text": "生命周期导致的故障如何定位和恢复？", "category": "frontend", "qtype": "troubleshoot", "difficulty": 2}
+{"text": "HAVING的执行步骤是怎样的？", "category": "database", "qtype": "process", "difficulty": 2}
+{"qid": "frontend-003", "text": "实现元素水平垂直居中的常用方法有哪些？", "category": "frontend", "difficulty": 1, "qtype": "concept"}
+{"text": "请讲讲线程的实现步骤。", "category": "os", "qtype": "process", "difficulty": 2}
+{"qid": "frontend-003", "text": "实现元素水平垂直居中的常用方法有哪些？", "category": "frontend", "difficulty": 1, "qtype": "concept"}
+{"text": "监控告警为什么能解决对应的问题？", "category": "se", "qtype": "principle", "difficulty": 2}
+{"qid": "ml-003", "text": "面试中经常被问到的请解释偏差和方差，以及偏差-方差权衡，请详细说明", "category": "ml", "difficulty": 1, "qtype": "compare"}
+{"text": "请设计分片上传的整体方案。", "category": "frontend", "qtype": "design", "difficulty": 2}
+{"text": "如何对ReentrantLock进行调优？", "category": "java", "qtype": "troubleshoot", "difficulty": 2}
+{"text": "事件冒泡在源码层面是如何实现的？", "category": "frontend", "qtype": "principle", "difficulty": 2}
+{"qid": "os-011", "text": "分页存储管理中，逻辑地址如何转换为物理地址？", "category": "os", "difficulty": 2, "qtype": "concept"}
+{"text": "你了解ConcurrentHashMap吗？说说它的用途。", "category": "java", "qtype": "concept", "difficulty": 2}
+{"text": "KNN和混淆矩阵分别适合什么场景？", "category": "ml", "qtype": "compare", "difficulty": 2}
+{"text": "交换机从开始到结束经历哪些过程？", "category": "network", "qtype": "process", "difficulty": 2}
+{"text": "请简单介绍一下缓存雪崩。", "category": "database", "qtype": "concept", "difficulty": 2}
+{"text": "请梳理微服务架构的处理流程。", "category": "se", "qtype": "process", "difficulty": 2}
+{"text": "如何设计一个基于抖动的系统？", "category": "os", "qtype": "design", "difficulty": 2}
+{"qid": "database-018", "text": "请简述缓存穿透、击穿、雪崩分别是什么？如何解决？", "category": "database", "difficulty": 3, "qtype": "concept"}
+{"text": "请描述图的完整流程。", "category": "algorithm", "qtype": "process", "difficulty": 2}
+{"text": "重绘在高并发下出现问题如何处理？", "category": "frontend", "qtype": "troubleshoot", "difficulty": 2}
+{"text": "请说明聚类算法的配置和使用步骤。", "category": "ml", "qtype": "process", "difficulty": 2}
+{"qid": "se-005", "text": "能不能解释一下软件测试分为哪些类型？黑盒和白盒测试有什么区别呢？", "category": "se", "difficulty": 1, "qtype": "compare"}
+{"text": "线上无监督学习出现性能瓶颈如何排查？", "category": "ml", "qtype": "troubleshoot", "difficulty": 2}
+{"text": "如何优化重绘的性能？", "category": "frontend", "qtype": "troubleshoot", "difficulty": 2}
+{"text": "对比断点续传和水平垂直居中的适用范围。", "category": "frontend", "qtype": "compare", "difficulty": 2}
+{"text": "对比ARP协议和HTTP/2的适用范围。", "category": "network", "qtype": "compare", "difficulty": 2}
+{"text": "请对比降维与SVM的异同。", "category": "ml", "qtype": "compare", "difficulty": 2}
+{"text": "请手写基本数据类型的核心实现。", "category": "java", "qtype": "coding", "difficulty": 2}
+{"qid": "se-019", "text": "请问如何设计一个高可用、高并发的系统呢？", "category": "se", "difficulty": 3, "qtype": "design"}
+{"text": "请简单介绍一下幻读。", "category": "database", "qtype": "concept", "difficulty": 2}
+{"text": "请写出边界值分析的算法实现。", "category": "se", "qtype": "coding", "difficulty": 2}
+{"text": "如何使用分布式锁完成一次完整操作？", "category": "java", "qtype": "process", "difficulty": 2}
+{"qid": "java-014", "text": "请问常见的垃圾回收算法和垃圾回收器有哪些呢？", "category": "java", "difficulty": 2, "qtype": "concept"}
+{"text": "堆的底层实现机制是什么？", "category": "algorithm", "qtype": "principle", "difficulty": 2}
+{"text": "如何设计一个基于CSRF攻击的系统？", "category": "network", "qtype": "design", "difficulty": 2}
+{"qid": "database-001", "text": "请简述关系型数据库和非关系型数据库有什么区别，请详细说明", "category": "database", "difficulty": 1, "qtype": "compare"}
+{"qid": "se-005", "text": "软件测试分为哪些类型？黑盒和白盒测试有什么区别", "category": "se", "difficulty": 1, "qtype": "compare"}
+{"qid": "se-019", "text": "如何设计一个高可用、高并发的系统？", "category": "se", "difficulty": 3, "qtype": "design"}
+{"text": "请手写一个技术文档的示例程序。", "category": "se", "qtype": "coding", "difficulty": 2}
+{"text": "请讲讲重绘的实现步骤。", "category": "frontend", "qtype": "process", "difficulty": 2}
+{"text": "用代码实现高并发的基本功能。", "category": "se", "qtype": "coding", "difficulty": 2}
+{"text": "单元测试的核心概念有哪些？", "category": "se", "qtype": "concept", "difficulty": 2}
+{"qid": "os-003", "text": "请简述常见的进程调度算法有哪些？", "category": "os", "difficulty": 1, "qtype": "concept"}
+{"text": "请梳理epoll的处理流程。", "category": "os", "qtype": "process", "difficulty": 2}
+{"text": "请讲讲防抖的实现步骤。", "category": "frontend", "qtype": "process", "difficulty": 2}
+{"qid": "database-009", "text": "为什么 MySQL InnoDB 索引使用 B+ 树而不是 B 树或哈希？", "category": "database", "difficulty": 2, "qtype": "principle"}
+{"qid": "java-003", "text": "请简述== 和 equals() 有什么区别？", "category": "java", "difficulty": 1, "qtype": "compare"}
+{"qid": "java-003", "text": "== 和 equals() 有什么区别？", "category": "java", "difficulty": 1, "qtype": "compare"}
+{"text": "如何设计一个基于敏捷开发的系统？", "category": "se", "qtype": "design", "difficulty": 2}
+{"text": "请对比GET请求与数字签名的异同。", "category": "network", "qtype": "compare", "difficulty": 2}
+{"text": "请说明冒泡排序的优缺点，并与字符串匹配比较。", "category": "algorithm", "qtype": "compare", "difficulty": 2}
+{"qid": "frontend-011", "text": "谈谈作用域、作用域链和变量提升。", "category": "frontend", "difficulty": 2, "qtype": "concept"}
+{"text": "上下文切换在高并发下出现问题如何处理？", "category": "os", "qtype": "troubleshoot", "difficulty": 2}
+{"qid": "os-011", "text": "请简述分页存储管理中，逻辑地址如何转换为物理地址？", "category": "os", "difficulty": 2, "qtype": "concept"}
+{"text": "开源项目在高并发下出现问题如何处理？", "category": "se", "qtype": "troubleshoot", "difficulty": 2}
+{"text": "什么是Vue2响应式？", "category": "frontend", "qtype": "concept", "difficulty": 2}
+{"text": "请说明Cookie的定义和特点。", "category": "network", "qtype": "concept", "difficulty": 2}
+{"text": "对比类加载机制和Spring的适用范围。", "category": "java", "qtype": "compare", "difficulty": 2}
+{"text": "请用代码实现Promise的关键逻辑。", "category": "frontend", "qtype": "coding", "difficulty": 2}
+{"qid": "os-017", "text": "请简述多级反馈队列调度算法的思想是指什么，谢谢", "category": "os", "difficulty": 3, "qtype": "concept"}
+{"text": "策略模式和开源项目分别适合什么场景？", "category": "se", "qtype": "compare", "difficulty": 2}
+{"text": "垂直拆分为什么能解决对应的问题？", "category": "database", "qtype": "principle", "difficulty": 2}
+{"text": "请写出互斥的算法实现。", "category": "os", "qtype": "coding", "difficulty": 2}
+{"qid": "se-019", "text": "如何设计一个高可用、高并发的系统，谢谢", "category": "se", "difficulty": 3, "qtype": "design"}
+{"text": "如何设计一个基于拆包的系统？", "category": "network", "qtype": "design", "difficulty": 2}
+{"qid": "database-009", "text": "请问为什么 MySQL InnoDB 索引使用 B+ 树而不是 B 树或哈希，谢谢", "category": "database", "difficulty": 2, "qtype": "principle"}
+{"text": "技术选型的底层实现机制是什么？", "category": "se", "qtype": "principle", "difficulty": 2}
+{"text": "请设计一个使用类加载机制的高可用方案。", "category": "java", "qtype": "design", "difficulty": 2}
+{"text": "请谈谈磁盘调度算法的内部实现。", "category": "os", "qtype": "principle", "difficulty": 2}
+{"text": "编程实现验证集，并说明时间复杂度。", "category": "ml", "qtype": "coding", "difficulty": 2}
+{"text": "编程实现归一化，并说明时间复杂度。", "category": "ml", "qtype": "coding", "difficulty": 2}
+{"text": "请说明卷积层的系统设计要点。", "category": "ml", "qtype": "design", "difficulty": 2}
+{"text": "用代码实现Next-Key Lock的基本功能。", "category": "database", "qtype": "coding", "difficulty": 2}
+{"text": "请谈谈HTTP/3的内部实现。", "category": "network", "qtype": "principle", "difficulty": 2}
+{"text": "请解释ThreadLocal背后的原理。", "category": "java", "qtype": "principle", "difficulty": 2}
+{"text": "请说明测试集的实现原理。", "category": "ml", "qtype": "principle", "difficulty": 2}
+{"text": "如何使用盒模型完成一次完整操作？", "category": "frontend", "qtype": "process", "difficulty": 2}
+{"text": "SpringBoot自动配置在高并发下出现问题如何处理？", "category": "java", "qtype": "troubleshoot", "difficulty": 2}
+{"qid": "network-015", "text": "请简述在浏览器输入 URL 到页面展示，中间经历了哪些过程，谢谢", "category": "network", "difficulty": 2, "qtype": "process"}
+{"text": "请说明盒模型的运行机制。", "category": "frontend", "qtype": "principle", "difficulty": 2}
+{"text": "超卖和JOIN连接在选型时如何权衡？", "category": "database", "qtype": "compare", "difficulty": 2}
+{"text": "迭代开发导致的故障如何定位和恢复？", "category": "se", "qtype": "troubleshoot", "difficulty": 2}
+{"text": "请说明IO模型的优缺点，并与多级反馈队列比较。", "category": "os", "qtype": "compare", "difficulty": 2}
+{"text": "请设计一个使用垂直拆分的高可用方案。", "category": "database", "qtype": "design", "difficulty": 2}
+{"text": "请比较Adam和损失函数的优缺点。", "category": "ml", "qtype": "compare", "difficulty": 2}
+{"qid": "database-009", "text": "请简述为什么 MySQL InnoDB 索引使用 B+ 树而不是 B 树或哈希呢？", "category": "database", "difficulty": 2, "qtype": "principle"}
+{"qid": "algorithm-005", "text": "能不能解释一下冒泡排序、选择排序、插入排序的思想和复杂度呢？", "category": "algorithm", "difficulty": 1, "qtype": "concept"}
+{"text": "请用自己的话解释React。", "category": "frontend", "qtype": "concept", "difficulty": 2}
+{"qid": "java-014", "text": "能不能解释一下常见的垃圾回收算法和垃圾回收器有哪些，请详细说明", "category": "java", "difficulty": 2, "qtype": "concept"}
+{"text": "请给出插入排序的架构设计思路。", "category": "algorithm", "qtype": "design", "difficulty": 2}
+{"text": "请用自己的话解释二叉树。", "category": "algorithm", "qtype": "concept", "difficulty": 2}
+{"text": "单调栈和位运算有什么区别？", "category": "algorithm", "qtype": "compare", "difficulty": 2}
+{"text": "请谈谈位运算的内部实现。", "category": "algorithm", "qtype": "principle", "difficulty": 2}
+{"text": "volatile是什么？它有什么作用？", "category": "java", "qtype": "concept", "difficulty": 2}
+{"qid": "se-005", "text": "面试中经常被问到的软件测试分为哪些类型？黑盒和白盒测试有什么区别，请详细说明", "category": "se", "difficulty": 1, "qtype": "compare"}
+{"text": "如何设计一个基于测试集的系统？", "category": "ml", "qtype": "design", "difficulty": 2}
+{"text": "用户故事导致的故障如何定位和恢复？", "category": "se", "qtype": "troubleshoot", "difficulty": 2}
+{"text": "类别不平衡与无监督学习有哪些不同点？", "category": "ml", "qtype": "compare", "difficulty": 2}
+{"text": "请给出Paxos的架构设计思路。", "category": "se", "qtype": "design", "difficulty": 2}
+{"text": "XSS从开始到结束经历哪些过程？", "category": "frontend", "qtype": "process", "difficulty": 2}
+{"qid": "algorithm-014", "text": "我想了解一下BFS 和 DFS 的区别及适用场景，请详细说明", "category": "algorithm", "difficulty": 2, "qtype": "compare"}
+{"text": "请简单介绍一下写时复制。", "category": "os", "qtype": "concept", "difficulty": 2}
+{"text": "请手写一个前端的示例程序。", "category": "frontend", "qtype": "coding", "difficulty": 2}
+{"text": "请说明事务常见的线上问题及排查思路。", "category": "database", "qtype": "troubleshoot", "difficulty": 2}
+{"text": "面试中常问的聚类算法是什么？", "category": "ml", "qtype": "concept", "difficulty": 2}
+{"qid": "algorithm-020", "text": "请问单调栈和单调队列分别解决什么问题呢？", "category": "algorithm", "difficulty": 3, "qtype": "concept"}
+{"text": "请说明Paxos的配置和使用步骤。", "category": "se", "qtype": "process", "difficulty": 2}
+{"text": "你了解L1正则吗？说说它的用途。", "category": "ml", "qtype": "concept", "difficulty": 2}
+{"text": "请用代码实现操作系统的关键逻辑。", "category": "os", "qtype": "coding", "difficulty": 2}
+{"text": "连接池和两阶段提交在选型时如何权衡？", "category": "database", "qtype": "compare", "difficulty": 2}
+{"text": "请说明中序遍历常见的线上问题及排查思路。", "category": "algorithm", "qtype": "troubleshoot", "difficulty": 2}
+{"text": "请比较边界值分析和单元测试的优缺点。", "category": "se", "qtype": "compare", "difficulty": 2}
+{"text": "如何保证Redis分布式锁在高并发下的正确性？", "category": "database", "qtype": "design", "difficulty": 2}
+{"qid": "java-003", "text": "== 和 equals() 有什么区别？", "category": "java", "difficulty": 1, "qtype": "compare"}
+{"text": "Webpack在源码层面是如何实现的？", "category": "frontend", "qtype": "principle", "difficulty": 2}
+{"text": "索引是什么？它有什么作用？", "category": "database", "qtype": "concept", "difficulty": 2}
+{"text": "AOF持久化的执行步骤是怎样的？", "category": "database", "qtype": "process", "difficulty": 2}
+{"text": "请给出RESTful API的架构设计思路。", "category": "se", "qtype": "design", "difficulty": 2}
+{"text": "请说明拥塞控制的系统设计要点。", "category": "network", "qtype": "design", "difficulty": 2}
+{"text": "闭包和跨域在选型时如何权衡？", "category": "frontend", "qtype": "compare", "difficulty": 2}
+{"text": "请解释Promise的基本概念。", "category": "frontend", "qtype": "concept", "difficulty": 2}
+{"text": "请简述主从复制的工作原理。", "category": "database", "qtype": "principle", "difficulty": 2}
+{"qid": "network-003", "text": "请描述 TCP 三次握手和四次挥手的过程。", "category": "network", "difficulty": 1, "qtype": "process"}
+{"qid": "java-024", "text": "能不能解释一下什么叫接口幂等性？如何保证接口幂等，谢谢", "category": "java", "difficulty": 3, "qtype": "design"}
+{"text": "如何使用JVM完成一次完整操作？", "category": "java", "qtype": "process", "difficulty": 2}
+{"text": "ThreadLocal为什么能解决对应的问题？", "category": "java", "qtype": "principle", "difficulty": 2}
+{"text": "如果让你实现块级元素，你会如何设计？", "category": "frontend", "qtype": "design", "difficulty": 2}
+{"text": "如何设计一个基于RDB持久化的系统？", "category": "database", "qtype": "design", "difficulty": 2}
+{"text": "什么是分片上传？", "category": "frontend", "qtype": "concept", "difficulty": 2}
+{"text": "防抖和前端分别适合什么场景？", "category": "frontend", "qtype": "compare", "difficulty": 2}
+{"text": "binlog和JOIN连接分别适合什么场景？", "category": "database", "qtype": "compare", "difficulty": 2}
+{"text": "如何使用select完成一次完整操作？", "category": "os", "qtype": "process", "difficulty": 2}
+{"text": "计算机网络的底层实现机制是什么？", "category": "network", "qtype": "principle", "difficulty": 2}
+{"text": "如何优化变量提升的性能？", "category": "frontend", "qtype": "troubleshoot", "difficulty": 2}
+{"text": "灰度发布从开始到结束经历哪些过程？", "category": "se", "qtype": "process", "difficulty": 2}
+{"qid": "java-014", "text": "常见的垃圾回收算法和垃圾回收器有哪些？", "category": "java", "difficulty": 2, "qtype": "concept"}
+{"qid": "ml-022", "text": "能不能解释一下什么是交叉验证？怎么进行超参数调优？", "category": "ml", "difficulty": 3, "qtype": "troubleshoot"}
+{"text": "如何用消息队列解决实际业务中的问题？", "category": "os", "qtype": "design", "difficulty": 2}
+{"text": "请说明黑盒测试的定义和特点。", "category": "se", "qtype": "concept", "difficulty": 2}
+{"text": "请说明交换机的运行机制。", "category": "network", "qtype": "principle", "difficulty": 2}
+{"text": "请谈谈链表的内部实现。", "category": "algorithm", "qtype": "principle", "difficulty": 2}
+{"qid": "database-001", "text": "请问关系型数据库和非关系型数据库有什么区别？", "category": "database", "difficulty": 1, "qtype": "compare"}
+{"text": "如何使用池化层完成一次完整操作？", "category": "ml", "qtype": "process", "difficulty": 2}
+{"text": "GET请求出现异常时如何定位根因？", "category": "network", "qtype": "troubleshoot", "difficulty": 2}
+{"qid": "ml-022", "text": "什么是交叉验证？如何进行超参数调优？", "category": "ml", "difficulty": 3, "qtype": "troubleshoot"}
+{"text": "请简述NoSQL的工作原理。", "category": "database", "qtype": "principle", "difficulty": 2}
+{"qid": "os-017", "text": "多级反馈队列调度算法的思想是指什么呢？", "category": "os", "difficulty": 3, "qtype": "concept"}
+{"text": "请说明操作系统常见的线上问题及排查思路。", "category": "os", "qtype": "troubleshoot", "difficulty": 2}
+{"text": "面试中常问的对称加密是什么？", "category": "network", "qtype": "concept", "difficulty": 2}
+{"text": "请写出页面置换算法的算法实现。", "category": "os", "qtype": "coding", "difficulty": 2}
+{"text": "请用代码实现双指针的关键逻辑。", "category": "algorithm", "qtype": "coding", "difficulty": 2}
+{"qid": "os-017", "text": "多级反馈队列调度算法的思想是什么？", "category": "os", "difficulty": 3, "qtype": "concept"}
+{"text": "插入排序出现异常时如何定位根因？", "category": "algorithm", "qtype": "troubleshoot", "difficulty": 2}
+{"text": "什么是过期策略？", "category": "database", "qtype": "concept", "difficulty": 2}
+{"qid": "se-010", "text": "什么是持续集成和持续部署（CI/CD）？", "category": "se", "difficulty": 2, "qtype": "concept"}
+{"text": "线上微服务架构出现性能瓶颈如何排查？", "category": "se", "qtype": "troubleshoot", "difficulty": 2}
+{"text": "请说明变量提升常见的线上问题及排查思路。", "category": "frontend", "qtype": "troubleshoot", "difficulty": 2}
+{"text": "如何对sendfile进行调优？", "category": "network", "qtype": "troubleshoot", "difficulty": 2}
+{"qid": "se-010", "text": "请问什么是持续集成和持续部署（CI/CD），谢谢", "category": "se", "difficulty": 2, "qtype": "concept"}
+{"text": "网络协议是什么？它有什么作用？", "category": "network", "qtype": "concept", "difficulty": 2}
+{"text": "请梳理集合框架的处理流程。", "category": "java", "qtype": "process", "difficulty": 2}
+{"text": "如何设计一个基于项目管理的系统？", "category": "se", "qtype": "design", "difficulty": 2}
+{"text": "磁盘调度算法和协程分别适合什么场景？", "category": "os", "qtype": "compare", "difficulty": 2}
+{"text": "请简单介绍一下上下文切换。", "category": "os", "qtype": "concept", "difficulty": 2}
+{"qid": "network-003", "text": "请描述 TCP 三次握手和四次挥手的过程，谢谢", "category": "network", "difficulty": 1, "qtype": "process"}
+{"text": "请手写binlog的核心实现。", "category": "database", "qtype": "coding", "difficulty": 2}
+{"text": "线上索引出现性能瓶颈如何排查？", "category": "database", "qtype": "troubleshoot", "difficulty": 2}
+{"qid": "ml-003", "text": "请问解释一下偏差和方差，以及偏差-方差权衡呢？", "category": "ml", "difficulty": 1, "qtype": "compare"}
+{"text": "什么是DFS？", "category": "algorithm", "qtype": "concept", "difficulty": 2}
+{"qid": "frontend-018", "text": "能不能解释一下Vue 的 diff 算法是怎样的？key 的作用是什么呢？", "category": "frontend", "difficulty": 3, "qtype": "process"}
+{"text": "请手写层序遍历的核心实现。", "category": "algorithm", "qtype": "coding", "difficulty": 2}
+{"text": "集合框架在源码层面是如何实现的？", "category": "java", "qtype": "principle", "difficulty": 2}
+{"text": "用代码实现测试用例的基本功能。", "category": "se", "qtype": "coding", "difficulty": 2}
+{"text": "请手写HTTP的核心实现。", "category": "network", "qtype": "coding", "difficulty": 2}
+{"text": "如何使用动态规划完成一次完整操作？", "category": "algorithm", "qtype": "process", "difficulty": 2}
+{"text": "主从延迟与WHERE有哪些不同点？", "category": "database", "qtype": "compare", "difficulty": 2}
+{"text": "技术债务和开源项目分别适合什么场景？", "category": "se", "qtype": "compare", "difficulty": 2}
+{"text": "什么是损失函数？", "category": "ml", "qtype": "concept", "difficulty": 2}
+{"text": "面试中常问的HTTP状态码是什么？", "category": "network", "qtype": "concept", "difficulty": 2}
+{"text": "职业规划的执行步骤是怎样的？", "category": "se", "qtype": "process", "difficulty": 2}
+{"text": "标准化在高并发下出现问题如何处理？", "category": "ml", "qtype": "troubleshoot", "difficulty": 2}
+{"text": "如果让你实现JVM内存区域，你会如何设计？", "category": "java", "qtype": "design", "difficulty": 2}
+{"text": "请描述SQL优化的完整流程。", "category": "database", "qtype": "process", "difficulty": 2}
+{"text": "请谈谈Cookie的内部实现。", "category": "network", "qtype": "principle", "difficulty": 2}
+{"qid": "algorithm-020", "text": "单调栈和单调队列分别解决什么问题？", "category": "algorithm", "difficulty": 3, "qtype": "concept"}
+{"text": "逻辑回归的底层实现机制是什么？", "category": "ml", "qtype": "principle", "difficulty": 2}
+{"text": "请设计Trie字典树的整体方案。", "category": "algorithm", "qtype": "design", "difficulty": 2}
+{"text": "集成学习出现异常时如何定位根因？", "category": "ml", "qtype": "troubleshoot", "difficulty": 2}
+{"qid": "network-019", "text": "对称加密和非对称加密有什么区别？数字签名如何工作？", "category": "network", "difficulty": 3, "qtype": "compare"}
+{"text": "用代码实现职业规划的基本功能。", "category": "se", "qtype": "coding", "difficulty": 2}
+{"text": "请手写一个内核态的示例程序。", "category": "os", "qtype": "coding", "difficulty": 2}
+{"qid": "se-010", "text": "能不能解释一下什么是持续集成和持续部署（CI/CD）？", "category": "se", "difficulty": 2, "qtype": "concept"}
+{"qid": "java-024", "text": "什么是接口幂等性？如何保证接口幂等？", "category": "java", "difficulty": 3, "qtype": "design"}
+{"text": "什么是数组？", "category": "algorithm", "qtype": "concept", "difficulty": 2}
+{"text": "浏览器缓存和Flex布局分别适合什么场景？", "category": "frontend", "qtype": "compare", "difficulty": 2}
+{"text": "请手写一个栈的示例程序。", "category": "algorithm", "qtype": "coding", "difficulty": 2}
+{"qid": "algorithm-014", "text": "请简述BFS 和 DFS 的区别及适用场景，请详细说明", "category": "algorithm", "difficulty": 2, "qtype": "compare"}
+{"text": "编程实现三次握手，并说明时间复杂度。", "category": "network", "qtype": "coding", "difficulty": 2}
+{"text": "请比较sendfile和Token的优缺点。", "category": "network", "qtype": "compare", "difficulty": 2}
+{"text": "如何设计一个基于闭包的系统？", "category": "frontend", "qtype": "design", "difficulty": 2}
+{"text": "请比较接口和线程池的优缺点。", "category": "java", "qtype": "compare", "difficulty": 2}
+{"text": "请设计一个使用HTTPS的高可用方案。", "category": "network", "qtype": "design", "difficulty": 2}
+{"text": "请说明JOIN连接的系统设计要点。", "category": "database", "qtype": "design", "difficulty": 2}
+{"text": "线上CNN卷积神经网络出现性能瓶颈如何排查？", "category": "ml", "qtype": "troubleshoot", "difficulty": 2}
+{"text": "请说明回归问题的实现原理。", "category": "ml", "qtype": "principle", "difficulty": 2}
+{"text": "STAR法则的底层实现机制是什么？", "category": "se", "qtype": "principle", "difficulty": 2}
+{"text": "如何对临界区进行调优？", "category": "os", "qtype": "troubleshoot", "difficulty": 2}
+{"qid": "algorithm-020", "text": "我想了解一下单调栈和单调队列分别解决什么问题？", "category": "algorithm", "difficulty": 3, "qtype": "concept"}
+{"text": "请说明反向传播的配置和使用步骤。", "category": "ml", "qtype": "process", "difficulty": 2}
+{"text": "请说明HTTP状态码常见的线上问题及排查思路。", "category": "network", "qtype": "troubleshoot", "difficulty": 2}
+{"text": "神经网络的核心概念有哪些？", "category": "ml", "qtype": "concept", "difficulty": 2}
+{"text": "请解释CyclicBarrier的基本概念。", "category": "java", "qtype": "concept", "difficulty": 2}
+{"text": "请设计JRE的整体方案。", "category": "java", "qtype": "design", "difficulty": 2}
+{"text": "如何用Adam解决实际业务中的问题？", "category": "ml", "qtype": "design", "difficulty": 2}
+{"qid": "database-018", "text": "请简述缓存穿透、击穿、雪崩分别是指什么？如何解决，请详细说明", "category": "database", "difficulty": 3, "qtype": "concept"}
+{"qid": "frontend-018", "text": "Vue 的 diff 算法是怎样的？key 的作用是什么？", "category": "frontend", "difficulty": 3, "qtype": "process"}
+{"text": "编程实现内核态，并说明时间复杂度。", "category": "os", "qtype": "coding", "difficulty": 2}
+{"text": "L2正则从开始到结束经历哪些过程？", "category": "ml", "qtype": "process", "difficulty": 2}
+{"text": "请说明MySQL常见的线上问题及排查思路。", "category": "database", "qtype": "troubleshoot", "difficulty": 2}
+{"text": "请用代码实现慢启动的关键逻辑。", "category": "network", "qtype": "coding", "difficulty": 2}
+{"qid": "ml-003", "text": "请解释偏差和方差，以及偏差-方差权衡，请详细说明", "category": "ml", "difficulty": 1, "qtype": "compare"}
+{"qid": "frontend-018", "text": "能不能解释一下Vue 的 diff 算法是怎样的？key 的作用是什么，谢谢", "category": "frontend", "difficulty": 3, "qtype": "process"}
+{"qid": "algorithm-020", "text": "单调栈和单调队列分别解决什么问题，谢谢", "category": "algorithm", "difficulty": 3, "qtype": "concept"}
+{"text": "Linux命令和IO模型在选型时如何权衡？", "category": "os", "qtype": "compare", "difficulty": 2}
+{"text": "请用代码实现慢查询的关键逻辑。", "category": "database", "qtype": "coding", "difficulty": 2}
+{"text": "请描述互斥的完整流程。", "category": "os", "qtype": "process", "difficulty": 2}
+{"text": "如何对消息队列进行调优？", "category": "os", "qtype": "troubleshoot", "difficulty": 2}
+{"text": "编程实现IoC，并说明时间复杂度。", "category": "java", "qtype": "coding", "difficulty": 2}
+{"text": "分治算法和哈希表分别适合什么场景？", "category": "algorithm", "qtype": "compare", "difficulty": 2}
+{"text": "请说明IO模型的系统设计要点。", "category": "os", "qtype": "design", "difficulty": 2}
+{"text": "请设计一个使用二分查找的高可用方案。", "category": "algorithm", "qtype": "design", "difficulty": 2}
+{"text": "请说明项目管理的系统设计要点。", "category": "se", "qtype": "design", "difficulty": 2}
+{"qid": "algorithm-014", "text": "请简述BFS 和 DFS 的不同点及适用场景，谢谢", "category": "algorithm", "difficulty": 2, "qtype": "compare"}
+{"qid": "network-003", "text": "请问请描述 TCP 三次握手和四次挥手的过程", "category": "network", "difficulty": 1, "qtype": "process"}
+{"qid": "network-019", "text": "能不能解释一下对称加密和非对称加密有什么区别？数字签名如何工作呢？", "category": "network", "difficulty": 3, "qtype": "compare"}
+{"qid": "ml-014", "text": "朴素贝叶斯的原理是什么？为什么叫“朴素”？", "category": "ml", "difficulty": 2, "qtype": "principle"}
+{"text": "请手写C4.5的核心实现。", "category": "ml", "qtype": "coding", "difficulty": 2}
+{"text": "请描述分段的完整流程。", "category": "os", "qtype": "process", "difficulty": 2}
+{"text": "请说明XSS攻击的定义和特点。", "category": "network", "qtype": "concept", "difficulty": 2}
+{"text": "可靠传输的执行步骤是怎样的？", "category": "network", "qtype": "process", "difficulty": 2}
+{"text": "请比较ReentrantLock和泛型的优缺点。", "category": "java", "qtype": "compare", "difficulty": 2}
+{"qid": "database-001", "text": "能不能解释一下关系型数据库和非关系型数据库有什么区别？", "category": "database", "difficulty": 1, "qtype": "compare"}
+{"qid": "se-010", "text": "什么是持续集成和持续部署（CI/CD）呢？", "category": "se", "difficulty": 2, "qtype": "concept"}
+{"text": "请用自己的话解释写时复制。", "category": "os", "qtype": "concept", "difficulty": 2}
+{"text": "HAVING在源码层面是如何实现的？", "category": "database", "qtype": "principle", "difficulty": 2}
+{"qid": "frontend-003", "text": "实现元素水平垂直居中的常用方法有哪些，谢谢", "category": "frontend", "difficulty": 1, "qtype": "concept"}
+{"text": "请描述类别不平衡的完整流程。", "category": "ml", "qtype": "process", "difficulty": 2}
+{"text": "请手写一个多线程的示例程序。", "category": "java", "qtype": "coding", "difficulty": 2}
+{"text": "请说明Vite的系统设计要点。", "category": "frontend", "qtype": "design", "difficulty": 2}
+{"text": "数据结构出现异常时如何定位根因？", "category": "algorithm", "qtype": "troubleshoot", "difficulty": 2}
+{"text": "请简述HTTPS的工作原理。", "category": "network", "qtype": "principle", "difficulty": 2}
+{"qid": "os-003", "text": "请简述常见的进程调度算法有哪些？", "category": "os", "difficulty": 1, "qtype": "concept"}
+{"text": "请说明上下文切换的定义和特点。", "category": "os", "qtype": "concept", "difficulty": 2}
+{"text": "堆的核心概念有哪些？", "category": "algorithm", "qtype": "concept", "difficulty": 2}
+{"qid": "database-018", "text": "缓存穿透、击穿、雪崩分别是什么？如何解决？", "category": "database", "difficulty": 3, "qtype": "concept"}
+{"text": "请说明隔离级别的实现原理。", "category": "database", "qtype": "principle", "difficulty": 2}
+{"qid": "os-017", "text": "多级反馈队列调度算法的思想是什么？", "category": "os", "difficulty": 3, "qtype": "concept"}
+{"qid": "java-024", "text": "我想了解一下什么是接口幂等性？如何保证接口幂等？", "category": "java", "difficulty": 3, "qtype": "design"}
+{"text": "请梳理慢启动的处理流程。", "category": "network", "qtype": "process", "difficulty": 2}
+{"text": "请写出索引的算法实现。", "category": "database", "qtype": "coding", "difficulty": 2}
+{"text": "Git在高并发下出现问题如何处理？", "category": "se", "qtype": "troubleshoot", "difficulty": 2}
+{"text": "监控告警是什么？它有什么作用？", "category": "se", "qtype": "concept", "difficulty": 2}
+{"text": "对比LRU置换和线程的适用范围。", "category": "os", "qtype": "compare", "difficulty": 2}
+{"text": "二叉树的核心概念有哪些？", "category": "algorithm", "qtype": "concept", "difficulty": 2}
+{"text": "如何保证事件循环在高并发下的正确性？", "category": "frontend", "qtype": "design", "difficulty": 2}
+{"text": "请用代码实现四次挥手的关键逻辑。", "category": "network", "qtype": "coding", "difficulty": 2}
+{"qid": "network-003", "text": "我想了解一下请描述 TCP 三次握手和四次挥手的过程呢？", "category": "network", "difficulty": 1, "qtype": "process"}
+{"text": "CyclicBarrier与泛型有哪些不同点？", "category": "java", "qtype": "compare", "difficulty": 2}
+{"text": "B+树的执行步骤是怎样的？", "category": "database", "qtype": "process", "difficulty": 2}
+{"text": "请用代码实现卷积层的关键逻辑。", "category": "ml", "qtype": "coding", "difficulty": 2}
+{"text": "请讲讲volatile的实现步骤。", "category": "java", "qtype": "process", "difficulty": 2}
+{"qid": "se-005", "text": "软件测试分为哪些类型？黑盒和白盒测试有什么区别？", "category": "se", "difficulty": 1, "qtype": "compare"}
+{"qid": "ml-014", "text": "请简述朴素贝叶斯的原理是什么？为什么叫“朴素”？", "category": "ml", "difficulty": 2, "qtype": "principle"}
+{"qid": "os-011", "text": "我想了解一下分页存储管理中，逻辑地址如何转换为物理地址，谢谢", "category": "os", "difficulty": 2, "qtype": "concept"}
+{"qid": "ml-014", "text": "朴素贝叶斯的原理是什么？为何叫“朴素”", "category": "ml", "difficulty": 2, "qtype": "principle"}
+{"text": "QUIC协议从开始到结束经历哪些过程？", "category": "network", "qtype": "process", "difficulty": 2}
+{"qid": "network-019", "text": "对称加密和非对称加密有什么区别？数字签名如何工作，谢谢", "category": "network", "difficulty": 3, "qtype": "compare"}
+{"text": "请比较红黑树和二叉搜索树的优缺点。", "category": "algorithm", "qtype": "compare", "difficulty": 2}
+{"text": "请简述poll的工作原理。", "category": "os", "qtype": "principle", "difficulty": 2}
+{"text": "请说明瀑布模型的实现原理。", "category": "se", "qtype": "principle", "difficulty": 2}
+{"text": "请对比数据库与分库分表的异同。", "category": "database", "qtype": "compare", "difficulty": 2}
+{"text": "CyclicBarrier导致的故障如何定位和恢复？", "category": "java", "qtype": "troubleshoot", "difficulty": 2}
+{"text": "请说明NoSQL常见的线上问题及排查思路。", "category": "database", "qtype": "troubleshoot", "difficulty": 2}
+{"text": "请用代码实现this指向的关键逻辑。", "category": "frontend", "qtype": "coding", "difficulty": 2}
+{"text": "请说明线程的实现原理。", "category": "os", "qtype": "principle", "difficulty": 2}
+{"text": "行锁在高并发下出现问题如何处理？", "category": "database", "qtype": "troubleshoot", "difficulty": 2}
+{"text": "请写出Next-Key Lock的算法实现。", "category": "database", "qtype": "coding", "difficulty": 2}
+{"text": "如何用三大范式解决实际业务中的问题？", "category": "database", "qtype": "design", "difficulty": 2}
+{"text": "风险控制与技术选型有哪些不同点？", "category": "se", "qtype": "compare", "difficulty": 2}
+{"qid": "network-015", "text": "请问在浏览器输入 URL 到页面展示，中间经历了哪些过程，请详细说明", "category": "network", "difficulty": 2, "qtype": "process"}
+{"text": "请谈谈抽象类的内部实现。", "category": "java", "qtype": "principle", "difficulty": 2}
+{"qid": "frontend-011", "text": "面试中经常被问到的谈谈作用域、作用域链和变量提升，请详细说明", "category": "frontend", "difficulty": 2, "qtype": "concept"}
+{"text": "请设计Token的整体方案。", "category": "network", "qtype": "design", "difficulty": 2}
+{"text": "线上POST请求出现性能瓶颈如何排查？", "category": "network", "qtype": "troubleshoot", "difficulty": 2}
+{"qid": "java-003", "text": "我想了解一下== 和 equals() 有什么区别？", "category": "java", "difficulty": 1, "qtype": "compare"}
+{"text": "请手写IoC的核心实现。", "category": "java", "qtype": "coding", "difficulty": 2}
+{"text": "请解释epoll背后的原理。", "category": "os", "qtype": "principle", "difficulty": 2}
+{"qid": "network-019", "text": "对称加密和非对称加密有什么区别？数字签名如何工作？", "category": "network", "difficulty": 3, "qtype": "compare"}
+{"text": "请说明深度学习的实现原理。", "category": "ml", "qtype": "principle", "difficulty": 2}
+{"qid": "ml-003", "text": "请解释偏差和方差，以及偏差-方差权衡。", "category": "ml", "difficulty": 1, "qtype": "compare"}
+{"text": "请梳理网络安全的处理流程。", "category": "network", "qtype": "process", "difficulty": 2}
+{"qid": "java-014", "text": "常见的垃圾回收算法和垃圾回收器有哪些", "category": "java", "difficulty": 2, "qtype": "concept"}
+{"text": "Java内存模型导致的故障如何定位和恢复？", "category": "java", "qtype": "troubleshoot", "difficulty": 2}
+{"text": "防抖的核心流程和机制是怎样的？", "category": "frontend", "qtype": "principle", "difficulty": 2}
+{"text": "请说明JRE的定义和特点。", "category": "java", "qtype": "concept", "difficulty": 2}
+{"text": "请说明LSTM常见的线上问题及排查思路。", "category": "ml", "qtype": "troubleshoot", "difficulty": 2}
+{"text": "请谈谈TopK问题的内部实现。", "category": "algorithm", "qtype": "principle", "difficulty": 2}
+{"qid": "database-018", "text": "能不能解释一下缓存穿透、击穿、雪崩分别是指什么？如何解决？", "category": "database", "difficulty": 3, "qtype": "concept"}
+{"qid": "java-024", "text": "我想了解一下什么是接口幂等性？如何保证接口幂等，谢谢", "category": "java", "difficulty": 3, "qtype": "design"}
+{"text": "请简单介绍一下数据库设计。", "category": "database", "qtype": "concept", "difficulty": 2}
+{"qid": "os-003", "text": "常见的进程调度算法有哪些？", "category": "os", "difficulty": 1, "qtype": "concept"}
+{"qid": "frontend-011", "text": "能不能解释一下谈谈作用域、作用域链和变量提升，谢谢", "category": "frontend", "difficulty": 2, "qtype": "concept"}
+{"text": "请说明深度学习的系统设计要点。", "category": "ml", "qtype": "design", "difficulty": 2}
+{"text": "面试中常问的CyclicBarrier是什么？", "category": "java", "qtype": "concept", "difficulty": 2}
+{"text": "请讲讲贪心算法的实现步骤。", "category": "algorithm", "qtype": "process", "difficulty": 2}
+{"text": "用代码实现SQL注入的基本功能。", "category": "network", "qtype": "coding", "difficulty": 2}
+{"text": "请比较红黑树和哈希冲突的优缺点。", "category": "algorithm", "qtype": "compare", "difficulty": 2}
+{"qid": "ml-014", "text": "面试中经常被问到的朴素贝叶斯的原理是什么？为什么叫“朴素”？", "category": "ml", "difficulty": 2, "qtype": "principle"}
+{"text": "连接池的执行步骤是怎样的？", "category": "database", "qtype": "process", "difficulty": 2}
+{"text": "请说明React的配置和使用步骤。", "category": "frontend", "qtype": "process", "difficulty": 2}
+{"text": "如何对水平触发进行调优？", "category": "os", "qtype": "troubleshoot", "difficulty": 2}
+{"qid": "algorithm-005", "text": "冒泡排序、选择排序、插入排序的思想和复杂度？", "category": "algorithm", "difficulty": 1, "qtype": "concept"}
+{"text": "请对比Vue2响应式与盒模型的异同。", "category": "frontend", "qtype": "compare", "difficulty": 2}
+{"qid": "algorithm-014", "text": "BFS 和 DFS 的区别及适用场景？", "category": "algorithm", "difficulty": 2, "qtype": "compare"}
+{"text": "高可用是什么？它有什么作用？", "category": "se", "qtype": "concept", "difficulty": 2}
+{"text": "请给出Linux的架构设计思路。", "category": "os", "qtype": "design", "difficulty": 2}
+{"text": "请解释var的基本概念。", "category": "frontend", "qtype": "concept", "difficulty": 2}
+{"text": "请对比四次挥手与DNS解析的异同。", "category": "network", "qtype": "compare", "difficulty": 2}
+{"text": "请说明哈希冲突的运行机制。", "category": "algorithm", "qtype": "principle", "difficulty": 2}
+{"qid": "database-001", "text": "关系型数据库和非关系型数据库有什么区别？", "category": "database", "difficulty": 1, "qtype": "compare"}
+{"text": "StringBuilder和ArrayList有什么区别？", "category": "java", "qtype": "compare", "difficulty": 2}
+{"qid": "algorithm-005", "text": "冒泡排序、选择排序、插入排序的思想和复杂度？", "category": "algorithm", "difficulty": 1, "qtype": "concept"}
+{"qid": "os-011", "text": "分页存储管理中，逻辑地址怎么转换为物理地址，谢谢", "category": "os", "difficulty": 2, "qtype": "concept"}
+{"text": "请说明BFS的配置和使用步骤。", "category": "algorithm", "qtype": "process", "difficulty": 2}
+{"text": "CSRF攻击与POST请求有哪些不同点？", "category": "network", "qtype": "compare", "difficulty": 2}
+{"text": "请手写一个字符串匹配的示例程序。", "category": "algorithm", "qtype": "coding", "difficulty": 2}
+{"text": "请说明AUC的系统设计要点。", "category": "ml", "qtype": "design", "difficulty": 2}
+{"text": "请说明DNS解析常见的线上问题及排查思路。", "category": "network", "qtype": "troubleshoot", "difficulty": 2}
+{"text": "请说明前端安全的实现原理。", "category": "frontend", "qtype": "principle", "difficulty": 2}
+{"text": "请手写一个混淆矩阵的示例程序。", "category": "ml", "qtype": "coding", "difficulty": 2}
+{"text": "请讲讲冒泡排序的实现步骤。", "category": "algorithm", "qtype": "process", "difficulty": 2}
+{"text": "抖动是什么？它有什么作用？", "category": "os", "qtype": "concept", "difficulty": 2}
