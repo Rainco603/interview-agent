@@ -70,7 +70,19 @@ py -3.14 -m venv --system-site-packages venv
 
 训练曲线、混淆矩阵与指标输出在 `outputs/` 目录。
 
-## 五、目录结构
+## 五、公网部署
+
+GitHub Pages 仅用于静态展示，不能运行 Flask 后端。完整应用可使用仓库根目录的
+`render.yaml` 在 Render 上创建 Web Service：
+
+1. 打开 <https://render.com/deploy?repo=https://github.com/Rainco603/interview-agent> 并登录 Render；
+2. 选择 Blueprint，确认 `interview-agent` 服务并部署；
+3. 部署完成后 Render 会提供公开的 `https://*.onrender.com` 地址。
+
+公网环境会设置 `PUBLIC_DEPLOY=1`，此时在线代码执行接口会关闭，避免在公共服务器上运行任意用户代码；
+本地运行时该变量默认关闭，代码库的完整运行功能仍然可用。
+
+## 六、目录结构
 
 ```
 interview-agent/

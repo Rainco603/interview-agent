@@ -170,6 +170,11 @@ def code_list():
 
 @app.route("/api/code/run", methods=["POST"])
 def code_run():
+    if os.environ.get("PUBLIC_DEPLOY") == "1":
+        return jsonify({"ok": True, "result": {
+            "ok": False, "stdout": "",
+            "stderr": "公网演示模式已关闭在线代码执行，请下载项目后在本地运行完整版。",
+        }})
     data = request.get_json(force=True)
     code = data.get("code") or ""
     return jsonify({"ok": True, "result": agent.code_run(code)})
