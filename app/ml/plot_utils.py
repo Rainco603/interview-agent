@@ -19,17 +19,17 @@ def plot_training_curve(history, path, title="训练曲线"):
     """history: dict，键为 epoch/train_loss/val_loss 及可选指标。"""
     fig, ax = plt.subplots(1, 2, figsize=(11, 4.2))
     epochs = history["epoch"]
-    ax[0].plot(epochs, history["train_loss"], "o-", label="训练损失", color="#111111")
-    ax[0].plot(epochs, history["val_loss"], "s-", label="验证损失", color="#6b7280")
+    ax[0].plot(epochs, history["train_loss"], "o-", label="训练损失", color="#f97316")
+    ax[0].plot(epochs, history["val_loss"], "s-", label="验证损失", color="#b91c1c")
     ax[0].set_xlabel("Epoch"); ax[0].set_ylabel("Loss"); ax[0].set_title("损失曲线")
     ax[0].legend(); ax[0].grid(alpha=0.3)
 
     if "val_acc" in history:
-        ax[1].plot(epochs, history["val_acc"], "o-", color="#111111", label="验证准确率")
+        ax[1].plot(epochs, history["val_acc"], "o-", color="#15803d", label="验证准确率")
         ax[1].set_xlabel("Epoch"); ax[1].set_ylabel("Accuracy")
         ax[1].set_title("验证集准确率"); ax[1].legend(); ax[1].grid(alpha=0.3)
     elif "val_mae" in history:
-        ax[1].plot(epochs, history["val_mae"], "o-", color="#111111", label="验证 MAE")
+        ax[1].plot(epochs, history["val_mae"], "o-", color="#15803d", label="验证 MAE")
         ax[1].set_xlabel("Epoch"); ax[1].set_ylabel("MAE")
         ax[1].set_title("验证集平均绝对误差"); ax[1].legend(); ax[1].grid(alpha=0.3)
     plt.suptitle(title, fontsize=13)
@@ -43,7 +43,7 @@ def plot_confusion_matrix(cm, labels, path, title="混淆矩阵", normalize=True
     if normalize:
         cm = cm / cm.sum(axis=1, keepdims=True).clip(min=1)
     fig, ax = plt.subplots(figsize=(7.5, 6.2))
-    im = ax.imshow(cm, cmap="Greys", vmin=0, vmax=1 if normalize else cm.max())
+    im = ax.imshow(cm, cmap="Oranges", vmin=0, vmax=1 if normalize else cm.max())
     ax.set_xticks(range(len(labels))); ax.set_yticks(range(len(labels)))
     ax.set_xticklabels(labels, rotation=40, ha="right", fontsize=9)
     ax.set_yticklabels(labels, fontsize=9)
@@ -63,8 +63,8 @@ def plot_confusion_matrix(cm, labels, path, title="混淆矩阵", normalize=True
 
 def plot_score_scatter(y_true, y_pred, path, title="评分模型预测 vs 真实"):
     fig, ax = plt.subplots(figsize=(6.2, 5.6))
-    ax.scatter(y_true, y_pred, alpha=0.45, s=18, color="#111111")
-    ax.plot([0.5, 5.5], [0.5, 5.5], "k--", label="理想 y=x")
+    ax.scatter(y_true, y_pred, alpha=0.55, s=18, color="#f97316")
+    ax.plot([0.5, 5.5], [0.5, 5.5], "--", color="#15803d", label="理想 y=x")
     ax.set_xlim(0.5, 5.5); ax.set_ylim(0.5, 5.5)
     ax.set_xticks([1, 2, 3, 4, 5]); ax.set_yticks([1, 2, 3, 4, 5])
     ax.set_xlabel("真实分数"); ax.set_ylabel("预测分数")

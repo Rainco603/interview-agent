@@ -239,7 +239,7 @@ const App = {
         input.focus();
         send.click();
       }));
-    this.addQAMsg("agent", "你好！我是面试智能体。输入任意计算机岗位面试题，我会识别方向与题型、检索参考答案并给出讲解。试试下面的快捷问题 👇");
+    this.addQAMsg("agent", "你好！我是面试智能体。输入任意计算机岗位面试题，我会识别方向与题型、检索参考答案并给出讲解。试试下面的快捷问题。");
   },
 
   addQAMsg(role, text) {
@@ -268,7 +268,7 @@ const App = {
       </div>`;
     }
     if (data.trace && data.trace.length) {
-      html += `<div class="trace"><details><summary>🧠 查看智能体思考与执行轨迹（${data.trace.length} 步）</summary><ol>` +
+      html += `<div class="trace"><details><summary>查看智能体思考与执行轨迹（${data.trace.length} 步）</summary><ol>` +
         data.trace.map(t => `<li><b>${t.step}</b> · ${t.tool}：${this.escape(t.detail)}</li>`).join("") +
         `</ol></details></div>`;
     }
@@ -305,7 +305,7 @@ const App = {
       document.getElementById("interview-summary").style.display = "none";
       const plan = document.getElementById("iv-plan");
       plan.style.display = "block";
-      plan.innerHTML = `<h4>📋 规划与子目标拆解</h4><ol>` + data.plan.map(p => `<li><b>${p.step}</b>：${p.detail}</li>`).join("") + `</ol>`;
+      plan.innerHTML = `<h4>面试规划 · 子目标拆解</h4><ol>` + data.plan.map(p => `<li><b>${p.step}</b>：${p.detail}</li>`).join("") + `</ol>`;
       this.renderQuestion(data.question, data.index, data.total);
       document.getElementById("iv-feedback").innerHTML = "";
       document.getElementById("iv-answer").value = "";
@@ -317,8 +317,10 @@ const App = {
     this.state.ivIndex = index; this.state.ivTotal = total;
     document.getElementById("iv-progress-fill").style.width = `${(index / total) * 100}%`;
     document.getElementById("iv-progress-text").textContent = `第 ${index + 1} / ${total} 题`;
+    const dmap = { "基础": 1, "进阶": 2, "困难": 3 };
+    const d = dmap[q.difficulty_name] || q.difficulty || 1;
     document.getElementById("iv-q-meta").innerHTML =
-      `<span class="tag">${q.category_name}</span><span class="tag green">${q.difficulty_name}</span>`;
+      `<span class="tag">${q.category_name}</span><span class="tag diff-${d}">${q.difficulty_name}</span>`;
     document.getElementById("iv-q-text").textContent = q.q;
     document.getElementById("iv-q-tags").innerHTML = (q.tags || []).map(t => `<span class="tag gray">${t}</span>`).join("");
   },
@@ -369,7 +371,7 @@ const App = {
           </div>
         </div>
         <div class="point-list">${points || "<p class='empty'>暂无要点分析</p>"}</div>
-        <div class="reflection">🧠 ${this.escape(reflection)}</div>
+        <div class="reflection"><b>复盘建议</b>　${this.escape(reflection)}</div>
       </div>`;
     document.getElementById("iv-feedback").scrollIntoView({ behavior: "smooth", block: "nearest" });
   },
@@ -386,7 +388,7 @@ const App = {
     box.style.display = "block";
     const color = this.scoreColor(sum.avg_score);
     box.innerHTML = `
-      <h3>📊 本场面试总结报告</h3>
+      <h3>本场面试总结报告</h3>
       <div class="summary-grid">
         <div class="stat-card"><div class="stat-num">${sum.total}</div><div class="stat-label">作答题目</div></div>
         <div class="stat-card"><div class="stat-num" style="color:${color}">${sum.avg_score.toFixed(2)}</div><div class="stat-label">平均得分</div></div>
@@ -457,7 +459,7 @@ const App = {
           <p style="color:var(--ink-2)">${this.escape(s.advice)}</p>
           <div class="coverage-bar"><div style="width:${covPct}%"></div></div>
           <div class="point-list">${points || "<p class='empty'>该题未提供评分要点</p>"}</div>
-          ${data.reference_answer ? `<div class="ref-answer"><b>📖 参考答案：</b><br>${this.escape(data.reference_answer)}</div>` : ""}
+          ${data.reference_answer ? `<div class="ref-answer"><b>参考答案</b><br>${this.escape(data.reference_answer)}</div>` : ""}
         </div>
       </div>`;
   },
@@ -494,18 +496,24 @@ const App = {
       // 缓存当前列表与已展开详情，供点击展开时复用
       this._bankItems = items;
       this._bankDetail = {};
-      list.innerHTML = items.map((it, i) => `
+      list.innerHTML = items.map((it, i) => {
+        const d = it.difficulty || 1;
+        return `
         <div class="bank-item" id="bank-${i}">
           <div class="q-head" onclick="App.toggleBank(${i})">
-            <span class="tag">${this.escape(it.category_name)}</span>
-            <span class="tag green">${this.escape(it.difficulty_name)}</span>
+            <span class="q-idx">${String(i + 1).padStart(2, "0")}</span>
             <span class="q-text">${this.escape(it.q)}</span>
-            <span style="color:var(--ink-3)">▾</span>
+            <span class="q-meta-tags">
+              <span class="tag gray">${this.escape(it.category_name)}</span>
+              <span class="tag diff-${d}">${this.escape(it.difficulty_name)}</span>
+            </span>
+            <span class="q-caret" aria-hidden="true">⌄</span>
           </div>
           <div class="q-body" id="bank-body-${i}">
-            <div class="empty" style="padding:10px 0">点击展开查看评分要点与参考答案…</div>
+            <div class="empty">点击展开查看评分要点与参考答案…</div>
           </div>
-        </div>`).join("");
+        </div>`;
+      }).join("");
     } catch (e) {
       countEl.textContent = "检索失败";
       list.innerHTML = `<div class="empty" style="color:#dc2626;line-height:1.8">题库检索失败：${this.escape(e.message)}<br/>请确认 run.bat 黑色窗口仍在运行，然后点击“检索”重试。</div>`;
@@ -615,22 +623,22 @@ const App = {
     let grid = "";
     [0.25, 0.5, 0.75, 1].forEach(k => {
       const pts = cats.map((_, i) => pt(i, R * k).join(",")).join(" ");
-      grid += `<polygon points="${pts}" fill="none" stroke="#e2e8f0" stroke-width="1"/>`;
+      grid += `<polygon points="${pts}" fill="none" stroke="#e9e9e9" stroke-width="1"/>`;
     });
     cats.forEach((c, i) => {
       const [x, y] = pt(i, R);
-      grid += `<line x1="${cx}" y1="${cy}" x2="${x}" y2="${y}" stroke="#e2e8f0"/>`;
+      grid += `<line x1="${cx}" y1="${cy}" x2="${x}" y2="${y}" stroke="#e9e9e9"/>`;
       const [lx, ly] = pt(i, R + 24);
-      grid += `<text x="${lx}" y="${ly}" text-anchor="middle" dominant-baseline="middle" font-size="11" fill="#475569">${SHORT[c.id] || c.name}</text>`;
+      grid += `<text x="${lx}" y="${ly}" text-anchor="middle" dominant-baseline="middle" font-size="11" fill="#666">${SHORT[c.id] || c.name}</text>`;
     });
     const dataPts = cats.map((c, i) => pt(i, R * (byCat[c.id]?.mastery || 0) / 100).join(",")).join(" ");
     const dots = cats.map((c, i) => {
       const [x, y] = pt(i, R * (byCat[c.id]?.mastery || 0) / 100);
-      return `<circle cx="${x}" cy="${y}" r="3.5" fill="#2563eb"/>`;
+      return `<circle cx="${x}" cy="${y}" r="3.5" fill="#f97316"/>`;
     }).join("");
     document.getElementById("report-radar").innerHTML =
       `<svg width="360" height="340" viewBox="0 0 360 340">${grid}
-        <polygon points="${dataPts}" fill="rgba(37,99,235,.18)" stroke="#2563eb" stroke-width="2"/>${dots}</svg>`;
+        <polygon points="${dataPts}" fill="rgba(249,115,22,.16)" stroke="#f97316" stroke-width="2"/>${dots}</svg>`;
   },
 
   renderBars(byCat) {
@@ -685,7 +693,7 @@ const App = {
     out.textContent = "运行中…";
     const data = await this.api("/api/code/run", { method: "POST", body: { code: this.state.codeCurrent.code } });
     const r = data.result;
-    out.textContent = (r.ok ? "✅ 运行成功\n" : "❌ 运行失败\n") +
+    out.textContent = (r.ok ? "✓ 运行成功\n" : "✗ 运行失败\n") +
       (r.stdout ? r.stdout : "") + (r.stderr ? "\n[stderr]\n" + r.stderr : "");
   },
 
@@ -693,10 +701,10 @@ const App = {
   scoreColor(v) {
     v = Number(v) || 0;
     if (v >= 4.5) return "#16a34a";
-    if (v >= 3.5) return "#2563eb";
+    if (v >= 3.5) return "#ea580c";
     if (v >= 2.5) return "#d97706";
-    if (v >= 1.5) return "#ea580c";
-    return "#dc2626";
+    if (v >= 1.5) return "#dc2626";
+    return "#991b1b";
   },
 
   escape(s) {
